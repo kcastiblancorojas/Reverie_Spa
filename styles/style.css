@@ -1,0 +1,126 @@
+html {
+    font-size: 1rem;
+  }
+  
+
+
+@media (min-width: 576px) {
+    html {
+      font-size: 1.0rem; 
+    }
+}
+  
+
+@media (min-width: 768px) {
+    html {
+      font-size: 1.05rem; 
+    }
+}
+  
+
+@media (min-width: 992px) {
+    html {
+      font-size: 1.1rem; 
+    }
+}
+
+body{
+    background-color: #E6DFCF;
+    color: white;
+    font-family: Merriweather, Arial, Helvetica, sans-serif;
+    color: #000000;
+}
+#dummy{
+    width: 46%;
+}
+a{
+    transition: 4s all;
+}
+.nav-item a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+a:visited{
+    color: black;
+}
+a:link{
+    color: black;
+}
+
+@media(min-width : 992px){
+#mainImage{
+    min-height: 640px;
+    }   
+}
+
+.imageOverlay{
+    position : relative;
+}
+
+.imageOverlay:after, .imageOverlay:before {
+    position:absolute;
+    opacity:0;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+}
+.imageOverlay:before {
+    content: attr(data-content);
+    width:100%;
+    color:#000000;
+    z-index:1;
+    bottom:0;
+    padding:4px 10px;
+    text-align:center;
+    background:#AC9359;
+    box-sizing:border-box;
+    -moz-box-sizing:border-box;
+}
+.imageOverlay:hover:after, .imageOverlay:hover:before {
+    opacity:1;
+}
+.nav-item a{
+    font-size: larger;
+    color: #AC9359;
+}
+.frontPage{
+    font-size: 2.6rem;
+}
+.slogan{
+    font-size: 1.4rem;
+}
+.contactInfo{
+    color: white;
+}
+.btn-custom-gold {
+    background-color: #AC9359;
+    border-color: #AC9359;
+    color: rgb(0, 0, 0); 
+    transition: background-color 0.3s;
+}
+.btn-custom-gold:hover {
+    background-color: #90784B; 
+    border-color: #90784B;
+    color: rgb(0, 0, 0);
+}
+
+
+.contactInfo {
+  
+    background-color: #AC9359 !important;
+    color: black !important;
+    font-size: 0.9rem;
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+.contactInfo svg {
+    color: black !important;
+}
+
+
+
+
+
+
+
